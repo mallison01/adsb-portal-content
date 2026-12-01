@@ -3,9 +3,13 @@
     "version": "next",
     "released": "",
     "title": "Coming in the next release",
-    "added": [],
+    "added": [
+      "The Coverage Map has Repeaters and Mesh nodes layers (mesh nodes with each gateway's measured reach), in place of the 'Coming later' note"
+    ],
     "improved": [],
-    "fixed": [],
+    "fixed": [
+      "In the Replay, helicopters and other aircraft now show their real icon (a helicopter was drawn as a jet): the type description and wake class the icon needs now come with each aircraft's details"
+    ],
     "security": []
   },
   {
