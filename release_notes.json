@@ -11,7 +11,8 @@
   "fixed": [
    "In the Replay, helicopters and other aircraft now show their real icon (a helicopter was drawn as a jet): the type description and wake class the icon needs now come with each aircraft's details",
    "On the APRS Map, stations at the same spot (such as one call sign with several SSIDs) now fan out with a name column and a count when zoomed out, like mesh nodes, so their labels no longer sit on top of each other",
-   "A brand-new installation now starts: a 1.9.8 database step used the feeders location columns before they were created, so an empty database crashed at startup (existing sites were not affected)"
+   "A brand-new installation now starts: a 1.9.8 database step used the feeders location columns before they were created, so an empty database crashed at startup (existing sites were not affected)",
+   "River Traffic: the two halves of a ship's details message are now joined even when they arrive in separate uploads that reach different web workers (the waiting half is kept in the database)"
   ],
   "security": []
  },
