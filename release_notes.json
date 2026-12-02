@@ -1,8 +1,8 @@
 [
  {
-  "version": "next",
-  "released": "",
-  "title": "Coming in the next release",
+  "version": "1.9.13",
+  "released": "2026-12-02",
+  "title": "API for APRS, satellites and mesh, Coverage Map repeaters and mesh, and a new-install fix",
   "added": [
    "The Coverage Map has Repeaters and Mesh nodes layers (mesh nodes with each gateway's measured reach), in place of the 'Coming later' note",
    "API: APRS, Satellites and Mesh. Every list, page and number the website shows for them is now available to keys: APRS stations, a station's trail and weather, APRS weather and overview; the satellite list with radios and operator reports, passes over any place with sky tracks, tuning steps and Doppler, live positions, and satellite pictures and loops; mesh nodes, a node's page and history, links, measured coverage, health, weather, planning and published communities (channel keys stay on the site). Each has its own switch in Admin > API Keys and is on the API page"
