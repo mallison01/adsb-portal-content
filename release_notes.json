@@ -1,5 +1,20 @@
 [
  {
+  "version": "next",
+  "released": "",
+  "title": "Coming in the next release",
+  "added": [
+   "Feeder Protection (Admin > Feeder Protection): rate limits on every upload address, checks for data that cannot be true (ships and drones jumping impossibly far, ADS-B aircraft farther than radio reaches, far too many messages, with a lower ceiling for unclaimed stations), and an automatic pause, then ban, for a station that keeps sending it. Administrators can release, pause or ban; every limit is a setting. A paused or banned ADS-B station leaves the public pages; its hub connection is not cut"
+  ],
+  "improved": [
+   "River Traffic and Drones now keep what stations anywhere in the world send (the area setting still limits it if you set one)"
+  ],
+  "fixed": [],
+  "security": [
+   "Guessing AIS and drone upload addresses is throttled like the other upload addresses"
+  ]
+ },
+ {
   "version": "1.9.13",
   "released": "2026-12-02",
   "title": "API for APRS, satellites and mesh, Coverage Map repeaters and mesh, and a new-install fix",
