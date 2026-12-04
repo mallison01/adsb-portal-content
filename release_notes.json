@@ -11,7 +11,9 @@
    "Flight History search results, sorted lists and later pages are marked so search engines do not list them or follow their links; the plain Flight History page is still listed",
    "River Traffic and Drones now keep what stations anywhere in the world send. A site still holding the old built-in area is moved to the whole world once, with an audit entry; an area you chose yourself stays"
   ],
-  "fixed": [],
+  "fixed": [
+   "The portal no longer fails to start when its start-up database work collides with a web worker that is already writing (a database deadlock): start-up tries again"
+  ],
   "security": [
    "Guessing AIS and drone upload addresses is throttled like the other upload addresses"
   ]
