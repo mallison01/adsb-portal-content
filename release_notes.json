@@ -1,8 +1,8 @@
 [
  {
-  "version": "next",
-  "released": "",
-  "title": "Coming in the next release",
+  "version": "1.9.15",
+  "released": "2026-12-04",
+  "title": "Allowed Feeder Area can be left empty",
   "added": [],
   "improved": [],
   "fixed": [
