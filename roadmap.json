@@ -1429,6 +1429,12 @@
       "summary": "Channel use and airtime on the mesh node page, and temperature and dew point on weather station pages, keep two distinct colors in every theme.",
       "status": "done",
       "area": "Mesh"
+    },
+    {
+      "title": "Keeping crawlers from overloading Flight History",
+      "summary": "AI training crawlers are asked to stay off the site, no crawler is to open history searches, and one that does anyway is refused or slowed down. Search engines still list the public pages.",
+      "status": "done",
+      "area": "Platform"
     }
   ]
 }
