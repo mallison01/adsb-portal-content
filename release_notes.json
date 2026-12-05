@@ -1,8 +1,8 @@
 [
  {
-  "version": "next",
-  "released": "",
-  "title": "Coming in the next release",
+  "version": "1.9.17",
+  "released": "2026-12-04",
+  "title": "Place filters, airports worldwide, and station details filled in",
   "added": [
    "Country and state filters on the lists: Feeders, River Traffic, Drones, APRS Stations and Weather, Weather Stations, Balloon Flights, Sonde Receiving Stations, ACARS Stations, Mesh Nodes and Weather, Nets, Winlink Gateways, Flight History and Airports. Your home area is listed first, and Admin > Settings > Places and Search chooses what lists open showing (everywhere by default)",
    "Country and State choices on the feeder, weather and radiosonde statistics dashboards. Totals for the whole network and the aircraft statistics dashboard still cover everything",
