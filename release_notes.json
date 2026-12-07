@@ -6,7 +6,9 @@
   "added": [
    "Eighteen more amateur radio satellites on Satellite Passes, among them SO-131, SO-132, PO-101, SO-127 and AO-129, with their frequencies, and a Packet data filter for the faster digipeaters. A list of tracked satellites you saved gets them added once"
   ],
-  "improved": [],
+  "improved": [
+   "Satellite Passes opens looking 12 hours ahead instead of 48 (Admin > Settings > Satellites)"
+  ],
   "fixed": [
    "The Flights page (aircraft in the air now) has the Country and State filter the other lists got",
    "Satellites that are in none of CelesTrak's groups, and the newest ones with six-digit catalog numbers, now get orbit data and show passes"
