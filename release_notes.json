@@ -1,5 +1,19 @@
 [
  {
+  "version": "next",
+  "released": "",
+  "title": "Coming in the next release",
+  "added": [
+   "Eighteen more amateur radio satellites on Satellite Passes, among them SO-131, SO-132, PO-101, SO-127 and AO-129, with their frequencies, and a Packet data filter for the faster digipeaters. A list of tracked satellites you saved gets them added once"
+  ],
+  "improved": [],
+  "fixed": [
+   "The Flights page (aircraft in the air now) has the Country and State filter the other lists got",
+   "Satellites that are in none of CelesTrak's groups, and the newest ones with six-digit catalog numbers, now get orbit data and show passes"
+  ],
+  "security": []
+ },
+ {
   "version": "1.9.17",
   "released": "2026-12-04",
   "title": "Place filters, airports worldwide, and station details filled in",
