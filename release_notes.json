@@ -11,6 +11,7 @@
   ],
   "improved": [
    "The Aircraft Tracking page has the same new layout: the live numbers in one strip, and beside the radar every aircraft in the air, not just the first few. Sort it by highest, lowest, fastest or military, search for a flight, tail number or type, and open any one on the live map",
+   "The Weather page has the same new layout: the station numbers in one strip, the station map beside what is happening now (alerts, earthquakes, rivers, space weather and balloons), and the station list in its own scrolling box with its headings kept in view",
    "The Radiosondes overview has a new layout: the numbers in one strip, recent flights beside the next launches in short lists that scroll on their own, and far less page to scroll. It also lists balloons launched elsewhere that come down in Arkansas, and says which launch sites send them",
    "Satellite Passes opens looking 12 hours ahead instead of 48 (Admin > Settings > Satellites)",
    "Satellite paths on the maps run a whole orbit ahead instead of 45 minutes, and the Satellite Map offers 2 or 4 orbits",
