@@ -10,6 +10,7 @@
    "An almanac on My Weather (average and record highs and lows, the year's rain against average) from NOAA climate data, and the EPA AirNow air quality with tomorrow's forecast"
   ],
   "improved": [
+   "The Radiosondes overview has a new layout: the numbers in one strip, recent flights beside the next launches in short lists that scroll on their own, and far less page to scroll. It also lists balloons launched elsewhere that come down in Arkansas, and says which launch sites send them",
    "Satellite Passes opens looking 12 hours ahead instead of 48 (Admin > Settings > Satellites)",
    "Satellite paths on the maps run a whole orbit ahead instead of 45 minutes, and the Satellite Map offers 2 or 4 orbits",
    "The counts above the home map are now what the network hears in Arkansas: aircraft, weather stations, radiosondes, mesh nodes and APRS stations (and vessels or drones when there are some). The column beside the map counts Arkansas too",
