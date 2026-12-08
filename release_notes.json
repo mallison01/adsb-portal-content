@@ -23,7 +23,8 @@
    "Satellite Passes leads with the passes: a slim search bar, the numbers that matter, a Next Up card with a countdown and a large sky chart, and the satellite picker folded until you want it",
    "Every map has a toolbar along the bottom: Search, Maps, Filters, Layers, Tools, Settings, Weather and Legend. Each slides in its own short panel, so with nothing open the map has the whole screen. The long Layers and Filters list is gone, the choices are on/off switches, and on a phone the toolbar is within thumb reach",
    "Weather for a Place is now called My Weather and is laid out as a dashboard: a Right Now band with each reading's last 24 hours, a weather map (radar with Play and a time slider, satellite, station choices) beside The Week Ahead, one hour-by-hour drawing of the week, today against the record and average temperatures, and a Sun and Moon day bar",
-   "Frequencies, Call Signs and Talkgroups, Mesh Health, Mesh Weather, About and Service Status have the new layout: frequencies in a card for each service, a call sign's license beside everything the site knows about it, mesh problems in their own boxes, and a status page that lists anything needing attention first"
+   "Frequencies, Call Signs and Talkgroups, Mesh Health, Mesh Weather, About and Service Status have the new layout: frequencies in a card for each service, a call sign's license beside everything the site knows about it, mesh problems in their own boxes, and a status page that lists anything needing attention first",
+   "The home page has the new layout: the live numbers in one row, Right Now as small tiles beside the map that open to full width, and shorter service cards, two across on a phone"
   ],
   "fixed": [
    "The Kiosk Display's date and time no longer cover the map's Show List button: it starts at the top center and can be dragged anywhere, and the seasonal theme notice stays off the display",
@@ -33,7 +34,8 @@
    "A satellite pass that rises near the end of the chosen hours is shown in full instead of being cut off",
    "Combined weather station labels no longer wrap into a narrow column on the small weather maps",
    "Opening Mesh Nodes from the Feed menu stays in the Feed section instead of jumping to Mesh",
-   "On a phone the map data credits are much smaller and no longer cover the map toolbar"
+   "On a phone the map data credits are much smaller and no longer cover the map toolbar",
+   "The Coverage card on the home page shows how many stations are reporting again"
   ],
   "security": []
  },
