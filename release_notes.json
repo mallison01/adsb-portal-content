@@ -1,8 +1,8 @@
 [
  {
-  "version": "next",
-  "released": "",
-  "title": "Coming in the next release",
+  "version": "1.9.18",
+  "released": "2026-12-08",
+  "title": "New page layouts, a 3D aircraft map, and where stations have been",
   "added": [
    "Where a moving APRS station or mesh node has been: signed-in members choose 24 hours, 7 days or 30 days on its page and the track is drawn on the map. How long it is kept is in Admin > Settings (APRS and Mesh Nodes). Tracks start building once the services are updated",
    "3D Map (Aircraft menu, or View in 3D in the live map's Maps panel): the live aircraft on a tilted map you can turn and zoom, each with the silhouette of its type, pointed the way it is flying and drawn at its height with a line down to the ground. Click one for its card, its path in 3D, and Follow. Street or aerial picture. Starting tilt and height stretch are in Admin > Settings",
@@ -35,6 +35,7 @@
    "The page for a single airport, hospital, repeater, balloon, receiving station, launch site, feeder, weather station, mesh node, APRS station, vessel, drone or county has the new layout: buttons by the title, the numbers in one row, and what is known beside where it is"
   ],
   "fixed": [
+   "A hospital no longer picks up a neighbor's website and picture (the UAMS page showed the old Arkansas State Hospital), and photo credits no longer name the author twice. Run Admin > Data Updates > Hospital and County Websites and Pictures to correct what is already stored",
    "The Kiosk Display's date and time no longer cover the map's Show List button: it starts at the top center and can be dragged anywhere, and the seasonal theme notice stays off the display",
    "Maps that go round the world keep showing aircraft, stations, ships, paths and everything else after panning onto the next copy. They no longer zoom out so far that the same place shows twice",
    "The Flights page (aircraft in the air now) has the Country and State filter the other lists got",
