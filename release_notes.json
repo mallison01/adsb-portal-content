@@ -32,7 +32,8 @@
    "Satellites that are in none of CelesTrak's groups, and the newest ones with six-digit catalog numbers, now get orbit data and show passes",
    "A satellite pass that rises near the end of the chosen hours is shown in full instead of being cut off",
    "Combined weather station labels no longer wrap into a narrow column on the small weather maps",
-   "Opening Mesh Nodes from the Feed menu stays in the Feed section instead of jumping to Mesh"
+   "Opening Mesh Nodes from the Feed menu stays in the Feed section instead of jumping to Mesh",
+   "On a phone the map data credits are much smaller and no longer cover the map toolbar"
   ],
   "security": []
  },
