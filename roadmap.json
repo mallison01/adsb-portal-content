@@ -2,6 +2,12 @@
   "updated": "2026-12-08",
   "items": [
     {
+      "title": "Where stations and nodes have been",
+      "summary": "Signed-in members can see the track of a moving APRS station or mesh node over the last day, week or month, and APRS weather stations have charts and records like the site's own.",
+      "status": "done",
+      "area": "Radio"
+    },
+    {
       "title": "3D Map",
       "summary": "A tilting, turning map that shows live aircraft at their height, with real aircraft shapes pointed the way they are flying, the selected aircraft's path in the air, and street or aerial views.",
       "status": "done",

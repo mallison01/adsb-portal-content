@@ -4,6 +4,7 @@
   "released": "",
   "title": "Coming in the next release",
   "added": [
+   "Where a moving APRS station or mesh node has been: signed-in members choose 24 hours, 7 days or 30 days on its page and the track is drawn on the map. How long it is kept is in Admin > Settings (APRS and Mesh Nodes). Tracks start building once the services are updated",
    "3D Map (Aircraft menu, or View in 3D in the live map's Maps panel): the live aircraft on a tilted map you can turn and zoom, each with the silhouette of its type, pointed the way it is flying and drawn at its height with a line down to the ground. Click one for its card, its path in 3D, and Follow. Street or aerial picture. Starting tilt and height stretch are in Admin > Settings",
    "Widgets on the Kiosk Display: weather now, forecast, weather alerts, rain, humidity, wind, air quality, sun and moon and what the network hears, beside the date and time. Drag them where you want them, stretch them from the corner to any size (up to readable across a room on a TV), choose a look (see-through, solid, light, high contrast or no box) and full or big-and-simple detail, and pick the place for the weather in Setup. Widgets snap to the screen edges and to each other (joined ones move together), and each line of the weather widget can be turned off. A widget can be set several columns wide or rows tall to span others, and the widgets stay above a map's color bar and credit line. A bookmark or copied link keeps the layout",
    "Eighteen more amateur radio satellites on Satellite Passes, among them SO-131, SO-132, PO-101, SO-127 and AO-129, with their frequencies, and a Packet data filter for the faster digipeaters. A list of tracked satellites you saved gets them added once",
@@ -11,6 +12,9 @@
    "An almanac on My Weather (average and record highs and lows, the year's rain against average) from NOAA climate data, and the EPA AirNow air quality with tomorrow's forecast"
   ],
   "improved": [
+   "An APRS weather station's page now looks like the site's own weather stations: current conditions, charts, a daily summary and records",
+   "The radiosonde flight page has the new layout, and the airport page has a map (street or aerial), the key figures and the airports nearby",
+   "Boxes side by side are the same height on every page, and the 3D Map tilts to 85 degrees, nearly level with the horizon",
    "Your own and the public pages for a weather station, ADS-B feeder, mesh node and hospital lead with what matters now: big current figures with their last day drawn small, a map beside the details (a feeder's shows how far it hears in each direction, a node's shows which gateways heard it, a hospital's page lists the hospitals nearby), and charts three across. A feeder's activity chart now scales to its busiest moment instead of the next power of ten",
    "The Aircraft Tracking page has the same new layout: the live numbers in one strip, and beside the radar every aircraft in the air, not just the first few. Sort it by highest, lowest, fastest or military, search for a flight, tail number or type, and open any one on the live map",
    "The Weather page has the same new layout: the station numbers in one strip, the station map beside what is happening now (alerts, earthquakes, rivers, space weather and balloons), and the station list in its own scrolling box with its headings kept in view",
