@@ -1,8 +1,8 @@
 [
  {
-  "version": "next",
-  "released": "",
-  "title": "Coming in the next release",
+  "version": "1.9.20",
+  "released": "2026-12-09",
+  "title": "Vessel icons, layers on both maps and hourly rain amounts",
   "added": [],
   "improved": [
    "River Traffic is now called Vessel Traffic",
