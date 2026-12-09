@@ -4,7 +4,7 @@
     {
       "title": "New layout for your own station pages",
       "summary": "The pages for managing your sonde station, ACARS station and mesh login, and the administrator feeder page, match the new layout of the rest of the site.",
-      "status": "next",
+      "status": "done",
       "area": "Site"
     },
     {

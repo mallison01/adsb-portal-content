@@ -1,8 +1,8 @@
 [
  {
-  "version": "next",
-  "released": "",
-  "title": "Coming in the next release",
+  "version": "1.9.19",
+  "released": "2026-12-08",
+  "title": "New layout for your own station pages",
   "added": [],
   "improved": [
    "My Sonde Station, My ACARS Station and My Mesh Login have the new page layout: the status up top, then the station beside its settings. My Sonde Station also has a map showing where it is and what the public sees",
