@@ -1492,7 +1492,7 @@
     },
   {
    "title": "Every satellite findable, and the passes page opens on your own place",
-   "summary": "Any satellite in the CelesTrak working catalog can be searched by name or number on the Satellite Passes page and added for a look. The page opens on the member's own place like the maps do.",
+   "summary": "Any working amateur radio, weather (GOES, NOAA and others) or station satellite can be searched by name or number on the Satellite Passes page and added for a look. The page opens on the member's own place like the maps do.",
    "status": "next",
    "area": "Radio"
   }

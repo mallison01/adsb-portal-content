@@ -4,7 +4,7 @@
   "released": "",
   "title": "Every satellite, and passes for your own place",
   "added": [
-   "The Satellite Passes page can find any satellite in the CelesTrak catalog (about 15,000 working satellites): search by name or NORAD number, add one with a click, and its passes are worked out with the others. Added satellites stay on the page from one search to the next"
+   "The Satellite Passes page can find any satellite of interest in the CelesTrak catalog (amateur radio, weather, GOES and NOAA, and the space stations; ones that are finished or decayed are left out): search by name or NORAD number, add one with a click, and its passes are worked out with the others. Added satellites stay on the page from one search to the next"
   ],
   "improved": [
    "The Satellite Passes page opens on your own place: your feeder or claimed station when you are signed in, or the position this browser shared on a map, and the middle of the site's map only when neither is known"
