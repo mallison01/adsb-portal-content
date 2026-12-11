@@ -1,5 +1,13 @@
 [
  {
+  "version": "next",
+  "released": "",
+  "title": "More charts on the radiosonde flight page",
+  "added": [
+   "The radiosonde flight page now charts GNSS satellites in use, battery voltage, signal strength (RSSI), transmit frequency, and how many messages each receiving station sent in"
+  ]
+ },
+ {
   "version": "1.9.25",
   "released": "2026-12-11",
   "title": "Signing out lands on the home page, and a sign-in page left open keeps working",
