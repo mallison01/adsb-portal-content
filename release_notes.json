@@ -8,8 +8,12 @@
    "A flight can be opened as one receiving station heard it: a map of where the balloon was whenever that station received it, colored by signal strength, with the station, its farthest reach, the lowest and highest balloon it heard, and charts of signal, distance and altitude. Open it from the Map link beside each station on the flight page, or from the station's own page and its flight list. Flights recorded from now on keep every station's own reception; earlier flights show the positions where the station had the strongest signal and say so",
    "Admin > Settings > Radiosondes: Keep What Each Station Heard Every (Seconds)"
   ],
+  "improved": [
+   "Updates and security: the portal and its service images now run on Python 3.14 and Alpine 3.24 (Alpine 3.20 had reached the end of its security support), with newer gunicorn, psycopg, cryptography, tzdata and paho-mqtt. The weekly dependency check now also watches the service images' base images"
+  ],
   "fixed": [
-   "The Signal chart on the flight page no longer repeats the battery voltage, which has its own chart"
+   "The Signal chart on the flight page no longer repeats the battery voltage, which has its own chart",
+   "Security scan findings: the weather place page only returns to its own pages, and the weather place links and the kiosk setup lists escape what they show"
   ]
  },
  {
