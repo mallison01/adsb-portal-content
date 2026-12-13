@@ -1,7 +1,7 @@
 [
  {
-  "version": "next",
-  "released": "",
+  "version": "1.9.27",
+  "released": "2026-12-13",
   "title": "Matrix chat, Element and Alpine updates",
   "improved": [
    "Updates and security: the Matrix chat server moves to Synapse 1.167.0, the chat web app to Element 1.12.36, and the backup and mesh VPN images to Alpine 3.25"
