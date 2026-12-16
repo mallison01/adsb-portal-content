@@ -1,7 +1,7 @@
 [
  {
-  "version": "next",
-  "released": "",
+  "version": "1.9.30",
+  "released": "2026-12-16",
   "title": "AIS Feeders page and AIS Feeder Statistics",
   "added": [
    "Vessel Traffic: a public AIS Feeders page lists every receiver its owner chose to show, with online status, uptime, messages and vessels, and each receiver has its own page with an hourly chart and the vessels it heard",
