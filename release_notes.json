@@ -1,5 +1,16 @@
 [
  {
+  "version": "next",
+  "released": "",
+  "title": "AIS Feeders page and AIS Feeder Statistics",
+  "added": [
+   "Vessel Traffic: a public AIS Feeders page lists every receiver its owner chose to show, with online status, uptime, messages and vessels, and each receiver has its own page with an hourly chart and the vessels it heard",
+   "AIS Feeder Statistics: a Grafana dashboard like the aircraft one (feeders online, vessels, messages per second, uptime per receiver), opened from the Vessel Traffic menu and embedded at /view/ais-stats",
+   "Admin > Settings: how many days of hourly counts to keep and how many minutes of silence count as offline"
+  ]
+ },
+
+ {
   "version": "1.9.29",
   "released": "2026-12-15",
   "title": "AIS-Catcher can feed the site directly; ACARS network feed",

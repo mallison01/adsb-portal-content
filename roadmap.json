@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
     {
       "title": "More of the country on the maps",
@@ -1520,6 +1520,12 @@
     {
       "title": "Feed AIS and ACARS with the standard tools",
       "summary": "AIS-Catcher posts straight to the site with one option, and ACARS, VDL2 and HFDL can be sent from acars_router, acarsdec, dumpvdl2 and dumphfdl over UDP or TCP with no bridge.",
+      "status": "done",
+      "area": "Feeding"
+    },
+    {
+      "title": "AIS Feeders page and AIS Feeder Statistics",
+      "summary": "Vessel receivers get a public Feeders page, a page each, and a Grafana statistics dashboard like the aircraft one.",
       "status": "done",
       "area": "Feeding"
     }
