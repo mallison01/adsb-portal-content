@@ -1,7 +1,7 @@
 [
  {
-  "version": "next",
-  "released": "",
+  "version": "1.9.35",
+  "released": "2026-12-17",
   "title": "Vessel Replay and heat map work like the aircraft map's",
   "added": [
    "The Vessel Traffic Map has Tools with Replay and Heat map, the same as the aircraft map: a Replay bar along the bottom (minute steps, speed, date, time and slider) and a heat map of where vessels were over a period of up to the time the portal keeps positions",
