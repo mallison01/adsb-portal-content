@@ -1,7 +1,7 @@
 [
  {
-  "version": "next",
-  "released": "",
+  "version": "1.9.32",
+  "released": "2026-12-17",
   "title": "AIS on the Coverage Map; Vessel Traffic is worldwide",
   "added": [
    "Coverage Map: an AIS receiving stations layer, each station at its own location with an outline of how far it has heard vessels in every direction",
