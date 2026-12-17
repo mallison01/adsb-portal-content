@@ -16,7 +16,9 @@
    "Vessel positions are kept for 14 days by default (it was 3 days) so trips, downloads and the Replay have something to show; the setting can go up to 90 days",
    "Service Status and About list Wikidata and Wikimedia Commons as the source of vessel photographs"
   ],
-  "fixed": []
+  "fixed": [
+   "The maps on the feeder, station and weather lists were blank because a map drew its stations before it had a view; every list map now loads and zooms to fit the stations"
+  ]
  },
  {
   "version": "1.9.32",
@@ -116,7 +118,8 @@
   "fixed": [
    "A sign-in page left open for a while stopped accepting a passkey: its one-time request had expired. The page now asks for a new one before it runs out and when you return to the tab"
   ]
- },
+ },
+
  {
   "version": "1.9.24",
   "released": "2026-12-10",
@@ -124,7 +127,8 @@
   "fixed": [
    "On the County Map, Limit To (one state, one county, or the area around a place) now limits the counties drawn as well as the points on them; before, every county of the country stayed on the map and only the points were limited. The count above the map follows the limit"
   ]
- },
+ },
+
  {
   "version": "1.9.23",
   "released": "2026-12-10",
