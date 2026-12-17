@@ -1,7 +1,7 @@
 [
  {
-  "version": "next",
-  "released": "",
+  "version": "1.9.33",
+  "released": "2026-12-17",
   "title": "Feeder pages match, and Vessel Traffic gets history, replay, photos and downloads",
   "added": [
    "A visitor whose own area has no stations is taken to the closest area that has some, and everything on the home page (map, counts, weather, records, notable aircraft) follows it, with a line saying so",
