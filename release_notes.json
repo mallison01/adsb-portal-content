@@ -1,5 +1,24 @@
 [
  {
+  "version": "next",
+  "released": "",
+  "title": "Feeder pages match, and Vessel Traffic gets history, replay, photos and downloads",
+  "added": [
+   "Every feeders list (ADS-B, AIS, ACARS, radiosonde stations, weather) has a tall map on the left that zooms to show every station, and the list on the right; click a station in the list to find it on the map",
+   "AIS and ACARS station pages follow the ADS-B feeder page: an online band with tiles, a big map with an outline of how far the station hears, Range by Direction, an activity chart and the facts",
+   "Vessel History lists every vessel heard in a period; a vessel's page has its trips, a photograph from Wikimedia Commons (found by IMO number, with the photographer's credit) and period tabs on its trail",
+   "Vessel Replay plays past vessel traffic back on the map with play, pause, speed and a slider; each trip links to it",
+   "Signed-in members can download a vessel's track or one trip (CSV, GeoJSON, KML, GPX) and the history list (CSV), under the same daily limit as flight downloads",
+   "The flight page has a Messages Heard panel: how many messages the aircraft sent and which stations heard it last, the same facts a vessel page shows",
+   "Admin > Settings: replay length and size, trip gap, vessel photographs on or off, how often to look again, and the Wikidata and Commons addresses"
+  ],
+  "changed": [
+   "Vessel positions are kept for 14 days by default (it was 3 days) so trips, downloads and the Replay have something to show; the setting can go up to 90 days",
+   "Service Status and About list Wikidata and Wikimedia Commons as the source of vessel photographs"
+  ],
+  "fixed": []
+ },
+ {
   "version": "1.9.32",
   "released": "2026-12-17",
   "title": "AIS on the Coverage Map; Vessel Traffic is worldwide",
