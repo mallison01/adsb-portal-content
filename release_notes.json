@@ -1,5 +1,17 @@
 [
  {
+  "version": "next",
+  "released": "",
+  "title": "Vessel Replay on the same map toolbar as the aircraft map",
+  "added": [
+   "Vessel Replay has the map toolbar the aircraft map has (Search, Maps, Filters, Layers, Tools, Settings, Weather and Legend), a Replay bar with minute steps, and a heat map of where vessels were during the loaded period"
+  ],
+  "changed": [
+   "Vessel Replay opens zoomed on where most of the vessels were instead of the whole world, so the icons are not shrunk to dots"
+  ],
+  "fixed": []
+ },
+ {
   "version": "1.9.34",
   "released": "2026-12-17",
   "title": "Vessel Replay icons, and fewer stored points for vessels that are not underway",
