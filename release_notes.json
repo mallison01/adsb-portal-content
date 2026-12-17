@@ -1,7 +1,7 @@
 [
  {
-  "version": "next",
-  "released": "",
+  "version": "1.9.31",
+  "released": "2026-12-16",
   "title": "Ports list; location and automatic names for AIS and drone stations",
   "added": [
    "Ports: a public list of sea, river and lake ports (UN/LOCODE) under Vessel Traffic, updated from Admin > Data Updates",
