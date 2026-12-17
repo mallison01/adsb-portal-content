@@ -4,6 +4,7 @@
   "released": "",
   "title": "Feeder pages match, and Vessel Traffic gets history, replay, photos and downloads",
   "added": [
+   "A visitor whose own area has no stations is taken to the closest area that has some, and everything on the home page (map, counts, weather, records, notable aircraft) follows it, with a line saying so",
    "The API covers the newer features: vessels (list, one vessel, trips, history, replay data), AIS stations, the Ports list, ACARS, Remote ID drones, who heard an aircraft, radiosonde receiving stations, airports and hospitals; each part has its own switch in Admin > API Keys and is in the API documentation",
    "The home page follows the person: a signed-in member sees the area around their own feeder or station, and a visitor outside Arkansas sees the area around them when the proxy's visitor-location headers or a place their browser shared earlier say where they are (Settings > Public Pages); the position is never stored",
    "Maps open on where the stations and the traffic really are instead of a fixed box on Arkansas (Settings > Public Pages > Maps Open on the Data)",
