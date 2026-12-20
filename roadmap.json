@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "items": [
     {
       "title": "More of the country on the maps",
@@ -1490,33 +1490,48 @@
       "status": "done",
       "area": "Platform"
     },
-  {
-   "title": "Every satellite findable, and the passes page opens on your own place",
-   "summary": "Any working amateur radio, weather (GOES, NOAA and others) or station satellite can be searched by name or number on the Satellite Passes page and added for a look. The page opens on the member's own place like the maps do.",
-   "status": "done",
-   "area": "Radio"
-  },
-  {
-   "title": "Hospitals load for every state, and a wider area for mesh and APRS",
-   "summary": "The hospital update asks the Census locator for positions in batches and tries again after a server error, so loading every state no longer fails with a 502. Mesh reads four more states and a bigger box around Arkansas, and APRS reads 600 kilometers.",
-   "status": "done",
-   "area": "Map and Data"
-  },
-  {
-   "title": "County Map: Limit To limits the counties too",
-   "summary": "Choosing one state, one county or the area around a place on the County Map now limits the counties drawn as well as the points on them.",
-   "status": "done",
-   "area": "Map and Data"
-  },
-  {
-   "title": "Signing out lands on the home page with a Sign In button",
-   "summary": "Logging out or being signed out automatically now lands on the home page with a clear message and a Sign In button that returns you to the page you were on. A sign-in page left open keeps its passkey request fresh.",
-   "status": "done",
-   "area": "Accounts"
-  },
-  {"title": "Radiosonde flight charts, one-station view, and platform updates", "summary": "The flight page charts satellites, battery, RSSI, frequency and messages per station; a flight can be opened as one station heard it; Python 3.14, Alpine 3.24 and library updates with scan findings fixed.", "status": "done", "area": "Radiosondes"},
-  {"title": "Whole stack kept current: hub, containers and third-party software", "summary": "The hub system, Docker, Nginx Proxy Manager, Portainer and the databases were updated, Matrix chat moved to Synapse 1.167.0 and Element 1.12.36, and Dependabot now watches every service image so updates arrive as pull requests.", "status": "done", "area": "Platform"},
-  {"title": "Radiosonde flight page works again", "summary": "A script slip from 1.9.26 left radiosonde flight pages with no map, charts or telemetry; fixed, and the script check now covers every flight page.", "status": "done", "area": "Radiosondes"},
+    {
+      "title": "Every satellite findable, and the passes page opens on your own place",
+      "summary": "Any working amateur radio, weather (GOES, NOAA and others) or station satellite can be searched by name or number on the Satellite Passes page and added for a look. The page opens on the member's own place like the maps do.",
+      "status": "done",
+      "area": "Radio"
+    },
+    {
+      "title": "Hospitals load for every state, and a wider area for mesh and APRS",
+      "summary": "The hospital update asks the Census locator for positions in batches and tries again after a server error, so loading every state no longer fails with a 502. Mesh reads four more states and a bigger box around Arkansas, and APRS reads 600 kilometers.",
+      "status": "done",
+      "area": "Map and Data"
+    },
+    {
+      "title": "County Map: Limit To limits the counties too",
+      "summary": "Choosing one state, one county or the area around a place on the County Map now limits the counties drawn as well as the points on them.",
+      "status": "done",
+      "area": "Map and Data"
+    },
+    {
+      "title": "Signing out lands on the home page with a Sign In button",
+      "summary": "Logging out or being signed out automatically now lands on the home page with a clear message and a Sign In button that returns you to the page you were on. A sign-in page left open keeps its passkey request fresh.",
+      "status": "done",
+      "area": "Accounts"
+    },
+    {
+      "title": "Radiosonde flight charts, one-station view, and platform updates",
+      "summary": "The flight page charts satellites, battery, RSSI, frequency and messages per station; a flight can be opened as one station heard it; Python 3.14, Alpine 3.24 and library updates with scan findings fixed.",
+      "status": "done",
+      "area": "Radiosondes"
+    },
+    {
+      "title": "Whole stack kept current: hub, containers and third-party software",
+      "summary": "The hub system, Docker, Nginx Proxy Manager, Portainer and the databases were updated, Matrix chat moved to Synapse 1.167.0 and Element 1.12.36, and Dependabot now watches every service image so updates arrive as pull requests.",
+      "status": "done",
+      "area": "Platform"
+    },
+    {
+      "title": "Radiosonde flight page works again",
+      "summary": "A script slip from 1.9.26 left radiosonde flight pages with no map, charts or telemetry; fixed, and the script check now covers every flight page.",
+      "status": "done",
+      "area": "Radiosondes"
+    },
     {
       "title": "Feed AIS and ACARS with the standard tools",
       "summary": "AIS-Catcher posts straight to the site with one option, and ACARS, VDL2 and HFDL can be sent from acars_router, acarsdec, dumpvdl2 and dumphfdl over UDP or TCP with no bridge.",
@@ -1534,6 +1549,12 @@
       "summary": "A public Ports list, and AIS, Remote ID and ACARS stations get a location, a privacy level, an estimated location and an automatic name like ADS-B stations.",
       "status": "done",
       "area": "Feeding"
+    },
+    {
+      "title": "ACARS up to the other services' standard and a reorganized menu",
+      "summary": "ACARS gets an Overview, aircraft pages with trails, a map, CSV and API; the main menu is regrouped and ordered logically.",
+      "status": "done",
+      "area": "Aircraft"
     }
   ]
 }

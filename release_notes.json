@@ -1,5 +1,23 @@
 [
  {
+  "version": "1.9.36",
+  "released": "2026-12-20",
+  "title": "ACARS brought up to the other services, and a reorganized menu",
+  "added": [
+   "ACARS has an Overview page (message and station counts, an hourly chart, the most common labels, aircraft heard and the latest messages), an aircraft page with its position trail, an ACARS Map with the same tools as the other maps, and a CSV download of messages",
+   "The ACARS Map and the ACARS counts appear on the home page, and the API has ACARS aircraft and their trails",
+   "Menu: Mesh has its own top-level group again, next to Radio"
+  ],
+  "changed": [
+   "The main menu is regrouped and ordered logically: Aircraft (with Datalink (ACARS) and Drones), Vessel Traffic, Weather, Radiosondes, Radio, Mesh, Places, Community, Network, Feed; each group ends with its own Mine part",
+   "The Feed menu follows the same order as the main menu",
+   "The ACARS message list moved to ACARS Messages; old filtered links still work"
+  ],
+  "fixed": [
+   "A takedown of an aircraft's tail number now also hides its ACARS positions"
+  ]
+ },
+ {
   "version": "1.9.35",
   "released": "2026-12-17",
   "title": "Vessel Replay and heat map work like the aircraft map's",
@@ -89,7 +107,6 @@
    "Admin > Settings: how many days of hourly counts to keep and how many minutes of silence count as offline"
   ]
  },
-
  {
   "version": "1.9.29",
   "released": "2026-12-15",
@@ -151,7 +168,6 @@
    "A sign-in page left open for a while stopped accepting a passkey: its one-time request had expired. The page now asks for a new one before it runs out and when you return to the tab"
   ]
  },
-
  {
   "version": "1.9.24",
   "released": "2026-12-10",
@@ -160,7 +176,6 @@
    "On the County Map, Limit To (one state, one county, or the area around a place) now limits the counties drawn as well as the points on them; before, every county of the country stayed on the map and only the points were limited. The count above the map follows the limit"
   ]
  },
-
  {
   "version": "1.9.23",
   "released": "2026-12-10",
@@ -190,7 +205,8 @@
    "The Satellite Map can zoom out as far as you like, past one world filling the screen",
    "The Vessel Traffic map showed nothing in 1.9.21: a comment in its page script swallowed the rest of the line and the whole script failed to load. A test now loads every map page's scripts"
   ]
- }, {
+ },
+ {
   "version": "1.9.21",
   "released": "2026-12-09",
   "title": "More of the country on the maps, and maps that open on your own area",
