@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
     {
       "title": "More of the country on the maps",
@@ -1555,6 +1555,12 @@
       "summary": "ACARS gets an Overview, aircraft pages with trails, a map, CSV and API; the main menu is regrouped and ordered logically.",
       "status": "done",
       "area": "Aircraft"
+    },
+    {
+      "title": "One area rule for every overview, with a Worldwide card",
+      "summary": "Home and overview pages show your area (feeders, location or IP) and a Worldwide card; an empty area moves to the closest one with data; Aircraft Tracking is a map; unclaimed feeders are listed; security sweep and /metrics restriction.",
+      "status": "done",
+      "area": "Overviews"
     }
   ]
 }
