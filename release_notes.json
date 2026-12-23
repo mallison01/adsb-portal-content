@@ -1,5 +1,17 @@
 [
   {
+    "version": "1.9.39",
+    "released": "2026-12-23",
+    "title": "Data Updates page fixed",
+    "added": [
+      "Settings: Update the IP Location File Every (Days), under Scheduled Updates"
+    ],
+    "changed": [],
+    "fixed": [
+      "Admin > Data Updates failed to open in 1.9.38 because the new IP location job had no schedule setting"
+    ]
+  },
+  {
     "version": "1.9.38",
     "released": "2026-12-23",
     "title": "Guests are placed by their IP address; worldwide notes on the service cards",
