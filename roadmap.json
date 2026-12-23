@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "items": [
     {
       "title": "More of the country on the maps",
@@ -1559,6 +1559,12 @@
     {
       "title": "One area rule for every overview, with a Worldwide card",
       "summary": "Home and overview pages show your area (feeders, location or IP) and a Worldwide card; an empty area moves to the closest one with data; Aircraft Tracking is a map; unclaimed feeders are listed; security sweep and /metrics restriction.",
+      "status": "done",
+      "area": "Overviews"
+    },
+    {
+      "title": "Visitor location by IP address and worldwide notes on the service cards",
+      "summary": "Guests are placed from their IP address (free offline database) so the home page opens on their area; each service card notes the worldwide numbers.",
       "status": "done",
       "area": "Overviews"
     }

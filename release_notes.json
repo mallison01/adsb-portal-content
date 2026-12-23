@@ -1,5 +1,20 @@
 [
   {
+    "version": "1.9.38",
+    "released": "2026-12-23",
+    "title": "Guests are placed by their IP address; worldwide notes on the service cards",
+    "added": [
+      "A guest's rough place is found from their IP address (free DB-IP Lite database kept on the server, credited on the About page) when no proxy headers arrive, so the home page and overviews open on the area around them; nothing about the visitor is stored",
+      "When a page moves to the closest area with data, the home page says so",
+      "The service cards on the home page carry a Worldwide line (stations, feeders and the service's own numbers)",
+      "Settings: Find a Visitor's Place From Their IP Address, and the address of the IP location database; a Data Updates job keeps the file current"
+    ],
+    "changed": [
+      "The Worldwide card notes the closest area when the visitor's own area has no data"
+    ],
+    "fixed": []
+  },
+  {
     "version": "1.9.37",
     "released": "2026-12-21",
     "title": "Every overview follows your area, with a Worldwide card; unclaimed feeders listed",
